@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Letterfall — Catch the Rain, Spell the Word</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #05080F;
+    min-height: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(960px, 100%);
+    height: auto;
+    aspect-ratio: 960 / 640;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  p.note {
+    color: #64748B;
+    font-size: 13px;
+    margin: 10px 0 0;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="640"></canvas>
+<p class="note">Letterfall — letters rain down, catch them and spell words before they hit the floor. No install, no network, just this page.</p>
+<script src="./src/words.js"></script>
+<script src="./src/audio.js"></script>
+<script src="./src/game.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
